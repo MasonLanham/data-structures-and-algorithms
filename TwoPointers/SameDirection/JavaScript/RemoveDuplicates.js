@@ -10,11 +10,11 @@ function removeDuplicates(arr) {
     let slow = 0;
     let fast = 1;
     while(fast < arr.length){
-        if(arr[slow] != arr[fast]){
-            slow++;
+        if(arr[fast] != arr[slow]){
+            slow += 1
             arr[slow] = arr[fast];
         }
-        fast++;
+        fast += 1;
     }
     return slow + 1;
 }
